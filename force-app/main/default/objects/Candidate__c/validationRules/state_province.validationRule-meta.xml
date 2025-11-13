@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>state_province</fullName>
+    <active>false</active>
+    <errorConditionFormula>NOT(REGEX( State_Province__c , &quot;^[a-zA-Z]{2}$&quot;) )</errorConditionFormula>
+    <errorMessage>should be only twoo</errorMessage>
+</ValidationRule>

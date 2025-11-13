@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>band__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(actual_salary__c &lt; 2000000 ,  &quot;band c&quot;, 
+ IF(actual_salary__c &lt; 3000000 , &quot;band b&quot;, &quot;band a&quot;) )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>band</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
